@@ -1,0 +1,52 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/versions
+
+# Build do Next.js
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+
+# Variáveis de ambiente. NADA de .env com valor entra em commit.
+# O único arquivo de ambiente versionado é o .env.example, com tudo vazio.
+.env
+.env.*
+!.env.example
+
+# Guarde a VAULT_MASTER_KEY num gerenciador de senhas, nunca em arquivo no
+# repositório. Perder a chave é perder todas as credenciais do cofre, e
+# vazá-la é entregar todas elas.
+
+# Plataformas
+.vercel/
+.netlify/
+
+# Testes e cobertura
+coverage/
+*.lcov
+
+# Cache de ferramenta
+.eslintcache
+*.tsbuildinfo
+.turbo/
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
